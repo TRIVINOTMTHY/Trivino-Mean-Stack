@@ -1,0 +1,161 @@
+/* ============================= */
+/* CLEAN PROFESSIONAL LAYOUT */
+/* ============================= */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+/* ============================= */
+/* FORM SECTION */
+/* ============================= */
+
+.form-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
+
+.form-card input {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.form-card input:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+}
+
+/* ADD BUTTON */
+.add-btn {
+  grid-column: 1 / -1;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  background-color: #4a90e2;
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.add-btn:hover {
+  background-color: #357abd;
+}
+
+/* ============================= */
+/* BOOK LIST */
+/* ============================= */
+
+.books-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* BOOK CARD */
+.book-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+}
+
+.book-card h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.book-card p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #555;
+}
+
+/* ============================= */
+/* ACTION BUTTONS */
+/* ============================= */
+
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.edit-btn,
+.delete-btn {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* EDIT BUTTON */
+.edit-btn {
+  background-color: #28a745;
+  color: #ffffff;
+}
+
+.edit-btn:hover {
+  background-color: #218838;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+/* EMPTY MESSAGE */
+.empty {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 500;
+  color: #777;
+  margin-top: 20px;
+}
